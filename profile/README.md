@@ -19,37 +19,37 @@ ReCo is made up of several interconnected components categorized into:
 
 ## 🛠️ Hardware
 
-- **[KiCad PCB](https://github.com/ReCoFIIT/KiCad)** – Custom PCB designs for onboard electronics  
-- **[3D Printable Files](https://github.com/ReCoFIIT/hardware)** – STL models for mechanical parts *(Link coming soon)*
+- **[KiCad PCB](https://github.com/TP-TEAM05/KiCad)** – Custom PCB designs for onboard electronics  
+- **[3D Printable Files](https://github.com/TP-TEAM05/hardware)** – STL models for mechanical parts *(Link coming soon)*
 
 ---
 
 ## 🚗 On-Car Software
 
-- **[car-ops](https://github.com/ReCoFIIT/car-ops)** – DevOps and provisioning tools for the vehicles  
-- **[ROS2 Workspace](https://github.com/ReCoFIIT/ros2_ws)** – ROS2-based software for onboard vehicle logic
+- **[car-ops](https://github.com/TP-TEAM05/car-ops)** – DevOps and provisioning tools for the vehicles  
+- **[ROS2 Workspace](https://github.com/TP-TEAM05/ros2_ws)** – ROS2-based software for onboard vehicle logic
 
 ---
 
 ## 🏗️ Infrastructure
 
 The infrastructure is designed as a set of microservices using a custom UDP protocol.  
-Modules are organized in a [**polyrepository**](https://github.com/ReCoFIIT/reco) with Git submodules.
+Modules are organized in a [**polyrepository**](https://github.com/TP-TEAM05/reco) with Git submodules.
 
 ### Main Components
 
-- **[Frontend](https://github.com/ReCoFIIT/frontend)** – Web-based UI for system monitoring and control  
-- **[API](https://github.com/ReCoFIIT/backend)** – RESTful backend serving system data  
+- **[Frontend](https://github.com/TP-TEAM05/frontend)** – Web-based UI for system monitoring and control  
+- **[API](https://github.com/TP-TEAM05/backend)** – RESTful backend serving system data  
 
 ### Core Services
 
-- **[car-integration](https://github.com/ReCoFIIT/car-integration)**  
+- **[car-integration](https://github.com/TP-TEAM05/car-integration)**  
   Integrates vehicles with the infrastructure. Handles data collection and command dispatch.
 
-- **[decision-module](https://github.com/ReCoFIIT/decision-module)**  
+- **[decision-module](https://github.com/TP-TEAM05/decision-module)**  
   Performs high-level decision making based on real-time data and environmental inputs.
 
-- **[integration-api](https://github.com/ReCoFIIT/integration-api)**  
+- **[integration-api](https://github.com/TP-TEAM05/integration-api)**  
   Shared Go module providing interfaces and models used by the API, car-integration, and decision-module.
 
 ---
@@ -57,4 +57,4 @@ Modules are organized in a [**polyrepository**](https://github.com/ReCoFIIT/reco
 ## 📚 Documentation
 
 Each component contains its own documentation in the respective repositories.  
-Start with the [**ReCo Polyrepository**](https://github.com/ReCoFIIT/reco). For full system architecture and setup instructions see the [**Documentation repository**](https://github.com/ReCoFIIT/documentation)
+Start with the [**ReCo Polyrepository**](https://github.com/TP-TEAM05/reco). For full system architecture and setup instructions see the [**Documentation repository**](https://github.com/TP-TEAM05/documentation)
