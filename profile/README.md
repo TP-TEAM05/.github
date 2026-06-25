@@ -11,27 +11,13 @@ Originally developed at **FIIT, Slovak Technical University** in Bratislava.
 
 ReCo is made up of several interconnected components categorized into:
 
-- **Hardware**: Schematics and physical builds for the RC cars  
-- **Car Software**: Embedded systems and DevOps for onboard control  
-- **Infrastructure**: A microservice-based backend managing vehicle integration, decisions, and data flow
+- **Hardware**: Physical hardware, namely the cars and their components, component list available in docs   
+- **Reco Infrastructure**: A microservice-based backend managing vehicle integration, decisions, and data flow
+- **3rd Party Support Software**: Ros2 Workspace, Jetson, PythonAPI 
 
 ---
 
-## 🛠️ Hardware
-
-- **[KiCad PCB](https://github.com/TP-TEAM05/KiCad)** – Custom PCB designs for onboard electronics  
-- **[3D Printable Files](https://github.com/TP-TEAM05/hardware)** – STL models for mechanical parts *(Link coming soon)*
-
----
-
-## 🚗 On-Car Software
-
-- **[car-ops](https://github.com/TP-TEAM05/car-ops)** – DevOps and provisioning tools for the vehicles  
-- **[ROS2 Workspace](https://github.com/TP-TEAM05/ros2_ws)** – ROS2-based software for onboard vehicle logic
-
----
-
-## 🏗️ Infrastructure
+## 🏗️ Reco Infrastructure
 
 The infrastructure is designed as a set of microservices using a custom UDP protocol.  
 Modules are organized in a [**polyrepository**](https://github.com/TP-TEAM05/reco) with Git submodules.
